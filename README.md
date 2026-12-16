@@ -46,8 +46,69 @@ Localhost refonctionne et on retrouve notre article
 
 <img width="1280" height="413" alt="image" src="https://github.com/user-attachments/assets/5e3ef423-9cee-4bc1-a2b6-7dbddbcc24f9" />
 
-Seul problème rencontré pendant l'étape 1 à la fin pour t'envoyer le lien de mon github : c'était un vieux github qui apparemment a été masqué, j'ai donc passé le TP sur mon nouveau github
+Seul problème rencontré pendant l'étape 1 à la fin pour t'envoyer le lien de mon github : c'était un vieux github qui apparemment a été masqué, j'ai donc  le TP sur mon nouveau github
 
 <img width="1365" height="874" alt="image" src="https://github.com/user-attachments/assets/85a2eef3-4946-4e85-aab2-4b3e83726e8d" />
+
+
+Etape 2 :
+
+On créé et on ouvre le Dockerfile avec nano Dockerfile
+
+On y tape la commande pour créer une image Wordpress trouvée sur https://hub.docker.com/_/wordpress : FROM Wordpress
+
+Le health check n'était pas dans le cours, j'ai repris l'exemple de la documentation Docker : HEALTHCHECK CMD curl -f http://localhost/ || exit 1
+
+<img width="783" height="186" alt="image" src="https://github.com/user-attachments/assets/b5a7c036-6f3b-4890-9330-4912908be3e3" />
+
+on enregistre et on construit l'image
+
+<img width="2533" height="511" alt="image" src="https://github.com/user-attachments/assets/fc4ef28e-5edf-427f-850f-2d556a5c3a30" />
+
+
+On tape ensuite la commande qu'on avait tapée au niveau 1 pour créer le conteur DB, avec les demandes ajoutées par le niveau 2 : 
+
+la restart policy trouvée sur la documentation docker : --restart unless-stopped
+
+le fichier .env contenant les mots de passe, on peut donc enlever les mots de passe notés sur la commande du niveau 1
+
+
+<img width="960" height="322" alt="image" src="https://github.com/user-attachments/assets/8ae16ac2-c838-4a5b-845c-302a62b8dd75" />
+
+J'avais oublié de créer le .env d'où l'erreur je le créé donc maintenant avec les 3 passwords utilisés au niveau 1 :
+
+<img width="846" height="361" alt="image" src="https://github.com/user-attachments/assets/2b539d85-d325-4821-b45d-cb2606c24d36" />
+
+<img width="2556" height="166" alt="image" src="https://github.com/user-attachments/assets/e92bda6c-268d-4ef6-91ed-d62b442893cf" />
+
+Nouvelle erreur parceque j'ai utilisé les mêmes noms que les conteneurs du niveau 1 mais 2 conteneurs ne peuvent pas avoir le même nom
+
+on peut donc supprimer les premiers conteneurs du niveau 1 qui de toute facon ne servent plus a rien :
+
+<img width="687" height="162" alt="image" src="https://github.com/user-attachments/assets/7fc06edd-70b2-4f6e-90d9-8252c52afa7b" />
+
+On relance la commande :
+
+<img width="1185" height="231" alt="image" src="https://github.com/user-attachments/assets/82a17064-bbf9-4410-aa6a-fc351480477c" />
+
+
+Cette fois ça fonctionne, on recrée ensuite de la meme manière le conteneur Wordpress mais avec en plus : 
+
+limiter les ressources mémoire à 512 Mo : --memory 512m
+
+sur le wordpress-olivier créé plus tôt
+
+<img width="1222" height="310" alt="image" src="https://github.com/user-attachments/assets/489122f4-6ff1-47e0-a5ed-8a6c941d34bf" />
+
+les 2 conteneurs sont lancés et healthy :
+
+<img width="2202" height="117" alt="image" src="https://github.com/user-attachments/assets/6eadbc11-a346-4859-b695-c0ee30fe3be9" />
+
+Pour finir le niveau 2 :
+
+Commande du cours : docker network inspect app
+
+<img width="1404" height="445" alt="image" src="https://github.com/user-attachments/assets/b3bf532f-7550-49a2-a425-f813a64c08cb" />
+
 
 
