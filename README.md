@@ -45,3 +45,9 @@ On relance en relançant les 2 commandes RUN
 Localhost refonctionne et on retrouve notre article
 
 <img width="1280" height="413" alt="image" src="https://github.com/user-attachments/assets/5e3ef423-9cee-4bc1-a2b6-7dbddbcc24f9" />
+
+Seul problème rencontré pendant l'étape 1 à la fin pour t'envoyer le lien de mon github : c'était un vieux github qui apparemment a été masqué, j'ai donc passé le TP sur mon nouveau github
+
+<img width="1365" height="874" alt="image" src="https://github.com/user-attachments/assets/85a2eef3-4946-4e85-aab2-4b3e83726e8d" />
+
+
