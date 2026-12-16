@@ -46,7 +46,7 @@ Localhost refonctionne et on retrouve notre article
 
 <img width="1280" height="413" alt="image" src="https://github.com/user-attachments/assets/5e3ef423-9cee-4bc1-a2b6-7dbddbcc24f9" />
 
-Seul problème rencontré pendant l'étape 1 à la fin pour t'envoyer le lien de mon github : c'était un vieux github qui apparemment a été masqué, j'ai donc  le TP sur mon nouveau github
+Seul problème rencontré pendant l'étape 1 à la fin pour t'envoyer le lien de mon github : c'était un vieux github qui apparemment a été masqué, j'ai donc renvoyé le TP sur mon nouveau github
 
 <img width="1365" height="874" alt="image" src="https://github.com/user-attachments/assets/85a2eef3-4946-4e85-aab2-4b3e83726e8d" />
 
@@ -104,7 +104,7 @@ les 2 conteneurs sont lancés et healthy :
 
 <img width="2202" height="117" alt="image" src="https://github.com/user-attachments/assets/6eadbc11-a346-4859-b695-c0ee30fe3be9" />
 
-Pour finir le niveau 2 :
+Pour finir : inspecter le réseau :
 
 Commande du cours : docker network inspect app
 
