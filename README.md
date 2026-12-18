@@ -118,3 +118,62 @@ Les conteneurs ont redémarré tout seul gràce au --restart unless-stopped
 
 Ca marche !
 
+On commence par supprimer les conteneurs déja créés puisqu'ils ne seront plus utiles et ça nous permet de garder le port 3000 dans le compose.
+
+<img width="673" height="169" alt="image" src="https://github.com/user-attachments/assets/d96b2d8e-5f0f-4331-86d4-314d2a954b83" />
+
+on créé le docker compose avec nano docker-compose.yml
+
+On réutilise les commandes utilisées pour créer les conteneurs au niveau 2 SQL et Wordpress, adaptées au YAML
+
+On rajoute phpmyadmin dont on trouve l'image et les réglages à nouveau sur dockerhub : https://hub.docker.com/_/phpmyadmin
+
+<img width="612" height="991" alt="image" src="https://github.com/user-attachments/assets/c89d4de4-64b1-4927-b225-03fbcd3a186d" />
+
+Docker Compose requiert de déclarer les volumes, on déclare donc les volumes des 2 conteneurs qu'on rajoute à la fin du docker compose :
+
+<img width="168" height="153" alt="image" src="https://github.com/user-attachments/assets/837ddfdf-0a65-4293-985e-07e35d3690fb" />
+
+<img width="2550" height="298" alt="image" src="https://github.com/user-attachments/assets/67b10939-19f6-4a85-86ea-815a56536c71" />
+
+On lance le docker compose up -d
+
+<img width="2547" height="304" alt="image" src="https://github.com/user-attachments/assets/6a620794-69cb-43ef-a125-1cb2ead15e9b" />
+
+Il télécharge l'image phpmyadmin qui est la seule qu'il n'a pas encore
+
+On vérifie que tout a fonctionné avec un docker compose ps
+
+<img width="2356" height="235" alt="image" src="https://github.com/user-attachments/assets/69ed3474-0891-4831-9c69-b013cb3d2e5a" />
+
+De meme pour le site Wordpress :
+
+<img width="1138" height="597" alt="image" src="https://github.com/user-attachments/assets/ad5dd96d-0730-4f58-9ebd-4877ab4c2d1a" />
+
+Le conteneur est nouveau il faut donc réinstaller Wordpress.
+
+Sur le port 8081 on voit bien phpmyadmin :
+
+<img width="1021" height="919" alt="image" src="https://github.com/user-attachments/assets/b24a260a-3e64-478f-afa4-3cb56db6e80a" />
+
+On s'y connecte via wp :
+
+<img width="1086" height="535" alt="image" src="https://github.com/user-attachments/assets/3fe08944-e6c3-4c0f-a9d3-9ab0085afed1" />
+
+On retrouve bien la base wordpress à gauche.
+
+<img width="739" height="219" alt="image" src="https://github.com/user-attachments/assets/5e29b513-222e-456c-951b-2868fb128262" />
+
+docker compose down arrête et supprime les 3 conteneurs mais garde les volumes ce qui nous permettra de les relancer dans des conteneurs neufs au prochain docker compose up -d
+
+Plus rien n'est en route :
+
+<img width="1057" height="58" alt="image" src="https://github.com/user-attachments/assets/549fb00d-c945-4293-8f1c-0f8f9efd4020" />
+
+
+
+
+
+
+
+
