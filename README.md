@@ -100,7 +100,7 @@ sur le wordpress-olivier créé plus tôt
 
 <img width="1222" height="310" alt="image" src="https://github.com/user-attachments/assets/489122f4-6ff1-47e0-a5ed-8a6c941d34bf" />
 
-les 2 conteneurs sont lancés et healthy :
+web est healthy :
 
 <img width="2202" height="117" alt="image" src="https://github.com/user-attachments/assets/6eadbc11-a346-4859-b695-c0ee30fe3be9" />
 
@@ -110,7 +110,7 @@ Commande du cours : docker network inspect app
 
 <img width="1404" height="445" alt="image" src="https://github.com/user-attachments/assets/b3bf532f-7550-49a2-a425-f813a64c08cb" />
 
-On relance le TP plus tard pour l'étape 3
+On relance le TP plus tard pour le niveau 3
 
 <img width="2196" height="306" alt="image" src="https://github.com/user-attachments/assets/1e7a9b87-6c25-46a9-96fc-d9e1697857b7" />
 
