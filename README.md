@@ -110,5 +110,11 @@ Commande du cours : docker network inspect app
 
 <img width="1404" height="445" alt="image" src="https://github.com/user-attachments/assets/b3bf532f-7550-49a2-a425-f813a64c08cb" />
 
+On relance le TP plus tard pour l'étape 3
 
+<img width="2196" height="306" alt="image" src="https://github.com/user-attachments/assets/1e7a9b87-6c25-46a9-96fc-d9e1697857b7" />
+
+Les conteneurs ont redémarré tout seul gràce au --restart unless-stopped
+
+Ca marche !
 
